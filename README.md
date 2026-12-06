@@ -430,6 +430,7 @@ The community is free to make 3rd party backends. Below is a list of community-m
 | ----------- | ------------------------------------------------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Herdr       | [backend-herdr](https://github.com/adriankarlen/smart-splits-backend-herdr) | @adriankarlen |                                                   |
 | Rex | [backend-rex](https://github.com/rawnly/smart-splits-backend-rex) | @rawnly | 
+| Tern | [smart-splits-backend-tern](https://github.com/ayamir/smart-splits-backend-tern) | @ayamir | Pane resizing and edge splitting use the optional Tern companion. |
 
 ### Multiple Backends
 
