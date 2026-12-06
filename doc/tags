@@ -17,6 +17,7 @@ smart-splits-protocol-contracts-activate()	smart-splits-protocol.txt	/*smart-spl
 smart-splits-protocol-contracts-detect()	smart-splits-protocol.txt	/*smart-splits-protocol-contracts-detect()*
 smart-splits-protocol-contracts-health()	smart-splits-protocol.txt	/*smart-splits-protocol-contracts-health()*
 smart-splits-protocol-contracts-move(direction,-opts)	smart-splits-protocol.txt	/*smart-splits-protocol-contracts-move(direction,-opts)*
+smart-splits-protocol-contracts-resize(direction,-opts)	smart-splits-protocol.txt	/*smart-splits-protocol-contracts-resize(direction,-opts)*
 smart-splits-protocol-interface	smart-splits-protocol.txt	/*smart-splits-protocol-interface*
 smart-splits-protocol-interface-options	smart-splits-protocol.txt	/*smart-splits-protocol-interface-options*
 smart-splits-protocol-operational-requirements	smart-splits-protocol.txt	/*smart-splits-protocol-operational-requirements*
@@ -25,6 +26,7 @@ smart-splits-protocol-table-of-contents	smart-splits-protocol.txt	/*smart-splits
 smart-splits-protocol-testing	smart-splits-protocol.txt	/*smart-splits-protocol-testing*
 smart-splits-protocol-testing-helpers	smart-splits-protocol.txt	/*smart-splits-protocol-testing-helpers*
 smart-splits-protocol-versioning	smart-splits-protocol.txt	/*smart-splits-protocol-versioning*
+smart-splits-protocol-what-core-does-not-give-you	smart-splits-protocol.txt	/*smart-splits-protocol-what-core-does-not-give-you*
 smart-splits-protocol-worked-example	smart-splits-protocol.txt	/*smart-splits-protocol-worked-example*
 smart-splits-protocol.txt	smart-splits-protocol.txt	/*smart-splits-protocol.txt*
 smart-splits-quick-start	smart-splits.txt	/*smart-splits-quick-start*
