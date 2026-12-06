@@ -1,5 +1,5 @@
 *smart-splits-protocol.txt*
-                          For Neovim >= 0.11.0    Last change: 2026 October 21
+                         For Neovim >= 0.11.0    Last change: 2026 December 06
 
 ==============================================================================
 Table of Contents                    *smart-splits-protocol-table-of-contents*
@@ -209,7 +209,7 @@ return `false` from `move()` and expose your own option for it:
 <
 
 
-RESIZE(DIRECTION, OPTS)*smart-splits-protocol-contracts-resize(direction,-opts)*
+RESIZE(DIRECTION, OPTS) *smart-splits-protocol-contracts-resize(direction,-opts)*
 
 Resize the current pane by `opts.amount` cells. Core calls this only when the
 current Neovim window already fills that axis, so nothing inside Neovim can
@@ -512,7 +512,7 @@ for writing backend tests, such as:
 
 
 ==============================================================================
-9. What core does not give you*smart-splits-protocol-what-core-does-not-give-you*
+9. What core does not give you *smart-splits-protocol-what-core-does-not-give-you*
 
 - **Pane identifiers.** Core no longer asks for them, and no longer compares them to work out whether
     a move succeeded. Your boolean return is the answer.
