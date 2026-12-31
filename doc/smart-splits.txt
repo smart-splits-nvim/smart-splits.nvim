@@ -493,14 +493,16 @@ The community is free to make 3rd party backends. Below is a list of
 community-maintained backends.
 
   ------------------------------------------------------------------------------------------------------
-  Multiplexer   Backend                     Maintainer      Notes
-  ------------- --------------------------- --------------- --------------------------------------------
+  Multiplexer   Backend                     Maintainer       Notes
+  ------------- --------------------------- ---------------  -------------------------------------------
   Herdr         backend-herdr               @adriankarlen
+
+  Herdr App     backend-herdr-app           @guilhermestella
 
   Rex           backend-rex                 @rawnly
 
-  Tern          smart-splits-backend-tern   @ayamir         Pane resizing and edge splitting use the
-                                                            optional Tern companion.
+  Tern          smart-splits-backend-tern   @ayamir          Pane resizing and edge splitting use the
+                                                             optional Tern companion.
   ------------------------------------------------------------------------------------------------------
 
 MULTIPLE BACKENDS                    *smart-splits-backends-multiple-backends*
