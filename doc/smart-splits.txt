@@ -1,5 +1,5 @@
 *smart-splits.txt*
-                         For Neovim >= 0.11.0    Last change: 2026 December 06
+                         For Neovim >= 0.11.0    Last change: 2026 December 31
 
 ==============================================================================
 Table of Contents                             *smart-splits-table-of-contents*
@@ -492,18 +492,18 @@ COMMUNITY BACKENDS ~
 The community is free to make 3rd party backends. Below is a list of
 community-maintained backends.
 
-  ------------------------------------------------------------------------------------------------------
-  Multiplexer   Backend                     Maintainer       Notes
-  ------------- --------------------------- ---------------  -------------------------------------------
+  ---------------------------------------------------------------------------------------------------------
+  Multiplexer   Backend                     Maintainer         Notes
+  ------------- --------------------------- ------------------ --------------------------------------------
   Herdr         backend-herdr               @adriankarlen
 
   Herdr App     backend-herdr-app           @guilhermestella
 
   Rex           backend-rex                 @rawnly
 
-  Tern          smart-splits-backend-tern   @ayamir          Pane resizing and edge splitting use the
-                                                             optional Tern companion.
-  ------------------------------------------------------------------------------------------------------
+  Tern          smart-splits-backend-tern   @ayamir            Pane resizing and edge splitting use the
+                                                               optional Tern companion.
+  ---------------------------------------------------------------------------------------------------------
 
 MULTIPLE BACKENDS                    *smart-splits-backends-multiple-backends*
 
